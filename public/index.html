@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Babyfoot Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Babyfoot Manager</h1>
+    <div class="match-container">
+        <div>
+            <input type="text" id="titleInput" placeholder="Enter match title">
+            <button class="add" onclick="addMatch()">Add Match</button>
+        </div>
+        <p class="counter">Unfinished Matches: <span id="unfinishedCount">0</span></p>
+        <ul id="matchList"></ul>
+    </div>
+    
+<div class="chat-container">
+    <h2>Live Chat</h2>
+    <input type="text" id="nicknameInput" placeholder="Enter your nickname">
+    <div id="chatMessages" class="chat-messages"></div>
+    <input type="text" id="chatInput" placeholder="Type a message...">
+    <button onclick="sendMessage()">Send</button>
+</div>
+
+
+
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
